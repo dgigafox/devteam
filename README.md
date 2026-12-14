@@ -8,7 +8,20 @@ of agents, and stops for your approval at every step that matters.
 /devteam:implement PROJ-123                     a ticket
 /devteam:implement Work on the review comments on PR #482
 /devteam:implement Change the checkout button colour to the brand blue
+/devteam:plane:write-prd ABC-12                 write a PRD into Plane Pages
 ```
+
+## Writing a PRD into Plane
+
+`/devteam:plane:write-prd` takes a Plane work item key or plain text. It writes
+a PRD with you, one section at a time, and previews how the work splits into an
+Epic and Stories. When you approve, it saves the PRD as one page in the
+project's Pages. It creates no tickets: they come later, from the page's story
+map.
+
+Nothing goes to Plane before you approve. A work item gives the project; with
+plain text, it asks which project. Needs a connected Plane MCP server with
+Pages turned on for the project.
 
 ## Why it exists
 
